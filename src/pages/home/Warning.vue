@@ -24,7 +24,7 @@ onMounted(() => {
 
   <div class="relative w-full min-h-screen"> 
     
-    <img class="absolute opacity-95 w-full h-full object-cover -z-10" 
+    <img class="absolute opacity-90 brightness-115 w-full h-full object-cover -z-10" 
     src="/images/sky.jpg" 
     draggable="false"
     />

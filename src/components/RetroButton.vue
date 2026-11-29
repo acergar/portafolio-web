@@ -59,7 +59,7 @@ const navigateWithDelay = () => {
         <button
             type="button"
             @click="navigateWithDelay"
-             :class="{ 'bg-gray-500 text-white': isPressed }"
+             :class="{ 'bg-gray-500': isPressed }"
              :style="{ backgroundColor: isPressed ? undefined : color, opacity: opacity }"
             class="relative flex items-center justify-center aspect-square p-3 transition-all duration-200 ease-in-out pixel-button"
         >

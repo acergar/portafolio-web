@@ -65,21 +65,6 @@ function eliminarPersonaje() {
   personaje.value = ''
 }
 
-const pixels = [
-  { left: 97.6, top: 0 },
-  { left: 92.6, top: 25 },
-
-  { left: 35, top: 0 },
-  { left: 20, top: 68 },
-  { left: 28, top: 25 },
-  { left: 17, top: 37 },
-
-  { left: 19.7, top: -7 },
-
-  { left: 10, top: 0 },
-  { left: 3, top: 25 },
-]
-
 </script>
 
 <template>
@@ -88,24 +73,22 @@ const pixels = [
 
    <div class="absolute inset-0 overflow-hidden">
         <img
-            src="/images/fondo-windows.webp"
+            src="/images/sky.jpg"
             alt=""
-            class="absolute inset-0 w-full h-full object-cover opacity-88 brightness-120"
+            class="absolute inset-0 w-full h-full object-cover opacity-85 brightness-110"
         />
         <div
           class="hidden min-[1250px]:block absolute w-[13%] -rotate-3"
-          style="left: 12%; top: 69%;"
+          style="left: 13%; top: 73%;"
         >
           <div
-            class="absolute inset-0 bg-yellow-100/20 blur-2xl rounded-full scale-125 opacity-60"
+            class="absolute inset-0 bg-white blur-xl rounded-full scale-125 opacity-60"
           ></div>
           <img
             src="/creatures/tama-sentado.png"
             class="relative w-full h-auto object-contain opacity-85 drop-shadow-[-1px_-1px_0px_white]"
           />
-          <div
-            class="absolute left-1/2 bottom-[1%] -translate-x-1/2 translate-y-1/2 w-[65%] h-[9%] rounded-full bg-black/80 blur-md"
-          ></div>
+    
         </div>
     </div>
 
@@ -117,7 +100,7 @@ const pixels = [
         class="block w-fit no-underline"
       >
 
-        <div class="w-[clamp(280px,25vw,450px)] bg-black/50 border border-gray-800 rounded-none p-0.5
+        <div class="w-[clamp(280px,25vw,450px)] bg-gray-400 border border-gray-800 rounded-none p-0.5
           shadow-[3px_3px_0px_#101b3b,0_5px_12px_rgba(0,0,0,0.25)]
         ">
 
@@ -223,37 +206,8 @@ const pixels = [
     </div>
   </div>
 
-  <div class="absolute top-0 left-0 w-full
-      h-36 sm:h-44 lg:h-52
-      pointer-events-none z-10 overflow-hidden"
-    >
-
-    <div 
-      class="absolute top-0 left-0 w-full 
-      h-14 md:h-16 lg:h-20 bg-[#fef15c]"
-    >
-    </div>
-
-    <div class="absolute top-14 md:top-16 lg:top-20
-      left-0 w-full h-20 md:h-25 lg:h-32 overflow-hidden">
-      
-      <div
-        v-for="(pixel, index) in pixels"
-        :key="index"
-        class="absolute bg-[#fef15c]"
-        :style="{
-          left: pixel.left + '%',
-          top: pixel.top + '%',
-          width: 'clamp(18px, 3vw, 32px)',
-          height: 'clamp(18px, 3vw, 32px)'
-        }"
-      ></div>
-
-    </div>
-  </div>
-
-  <div class="absolute left-0 w-full flex justify-center z-10 pointer-events-none -mt-9 md:-mt-10 lg:-mt-14">
-    <h1 class="handjet text-9xl md:text-[9rem] lg:text-[12rem] text-black title-outline tracking-tighter whitespace-nowrap leading-none">    
+  <div class="absolute left-0 w-full flex justify-center z-10 pointer-events-none -mt-3 md:-mt-6 lg:-mt-7">
+    <h1 class="handjet text-7xl md:text-[7rem] lg:text-[8rem] text-black title-outline tracking-tighter whitespace-nowrap leading-none">    
     TAMA-ups
     </h1>
   </div>
@@ -300,14 +254,14 @@ const pixels = [
 }
 
 .title-outline {
-  -webkit-text-stroke: 6px white;
+  -webkit-text-stroke: 5px white;
   paint-order: stroke fill;
   text-shadow:
     1px 1px 0 black,
     -1px 1px 0 black,
     1px -1px 0 black,
     -1px -1px 0 black;
-  transform: scaleY(0.55) scaleX(1.08);
+  transform: scaleY(0.50) scaleX(1.08);
   transform-origin: center;
 }
 

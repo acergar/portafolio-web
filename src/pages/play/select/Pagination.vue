@@ -46,7 +46,7 @@ const acceptTama = () => {
 
   localStorage.setItem('selectedTamaId', String(props.infoTama.id))
 
-  router.push('/home')
+  router.push('/play/care')
 }
 
 </script>
