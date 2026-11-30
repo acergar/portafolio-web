@@ -19,7 +19,7 @@ import RetroButton from '@/components/RetroButton.vue'
         :light-opacity="0.7"
         :dark-opacity="0.3"
         >
-        Back
+        <ArrowLeft :size="15"/>
         </RetroButton>
         
      </div>

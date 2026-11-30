@@ -18,7 +18,7 @@ import RetroButton from '@/components/RetroButton.vue'
             
         </div>
 
-        <div class="absolute">
+        <div class="absolute z-50">
     
             <RetroButton
             to="/home"
@@ -30,7 +30,7 @@ import RetroButton from '@/components/RetroButton.vue'
             :light-opacity="0.7"
             :dark-opacity="0.3"
             >
-            Back
+            <ArrowLeft :size="15"/>
             </RetroButton>
     
         </div>
@@ -42,11 +42,11 @@ import RetroButton from '@/components/RetroButton.vue'
             >
 
             <h1 class="text-5xl lg:text-7xl handjet">
-                ¡PLAY!
+                ¡TU AVENTURA COMIENZA AQUÍ!
             </h1>
 
-            <p class="text-xl lg:text-2xl handjet">
-                ¿Listo para concocer tu Tama?
+            <p class="text-2xl lg:text-3xl handjet">
+                ¿Preparado para jugar?
             </p>
 
             <RetroButton
@@ -58,27 +58,10 @@ import RetroButton from '@/components/RetroButton.vue'
                 :light-opacity="0.3"
                 :dark-opacity="0.4"
             >
-                START
+            START
             </RetroButton>
 
         </section>
-
-
-
-        <div class="absolute bottom-full left-[63%] md:bottom-[64%] lg:bottom-[250%] lg:left-[64%] pointer-events-auto">
-            <RetroButton 
-            to="/play/characters"
-            class="m-4 text-transparent text-base lg:text-xl handjet"
-                    color="#FFF15C"
-                    light="#FFF9B5"
-                    dark="#C9B52E"
-                :opacity="4"
-                :light-opacity="0.3"
-                :dark-opacity="0.4"
-            >
-            Select
-            </RetroButton>
-        </div>
 
         <RouterView />
        
