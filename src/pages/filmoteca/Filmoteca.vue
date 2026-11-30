@@ -1,6 +1,8 @@
 
 <script setup lang="ts">
 import RetroButton from '@/components/RetroButton.vue'
+import { ArrowLeft } from '@lucide/vue'
+
 
 </script>
 

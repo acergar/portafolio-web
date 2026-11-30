@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import RetroButton from '@/components/RetroButton.vue'
+import { ArrowLeft } from '@lucide/vue'
 
 </script>
 
@@ -41,7 +42,7 @@ import RetroButton from '@/components/RetroButton.vue'
             justify-center text-center gap-6 p-6"
             >
 
-            <h1 class="text-5xl lg:text-7xl handjet">
+            <h1 class="text-4xl lg:text-7xl handjet">
                 ¡TU AVENTURA COMIENZA AQUÍ!
             </h1>
 

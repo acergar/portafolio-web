@@ -1,6 +1,5 @@
 
 <script setup lang="ts">
-import RetroButton from '@/components/RetroButton.vue'
 import tamagotchisData from '@/data/characterslist.json'
 
 import { ref, computed } from 'vue'

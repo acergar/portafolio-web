@@ -1,9 +1,7 @@
 
 <script setup lang="ts">
 import RetroButton from '@/components/RetroButton.vue'
-
 import { ref } from 'vue'
-
 import { ArrowLeft } from '@lucide/vue'
 
 
@@ -41,6 +39,16 @@ const changerFollow = () => {
     @mousemove="moverPersonaje"
     @click="changerFollow"
   >
+        <video
+            autoplay
+            muted
+            loop
+            playsinline
+            class="fixed inset-0 w-full h-full object-cover blur-xs scale-105 z-0 pointer-events-none"
+            >
+            <source src="/images/estrellas.mp4" />
+        </video>
+
         <div class="fixed top-5 left-5 z-60">
             <RetroButton
             to="/home"
@@ -118,9 +126,9 @@ const changerFollow = () => {
             left: posicion.x,
             top: posicion.y
         }"
-        class="fixed opacity-70 z-0 w-20 h-20 object-contain
+        class="fixed opacity-85 z-0 w-20 h-20 object-contain
                 pointer-events-none -translate-x-1/2 -translate-y-1/2
-                transition-all duration-500 ease-in-out"
+                transition-all duration-500 ease-in-out invert"
         />
 
   </div>
@@ -132,8 +140,7 @@ const changerFollow = () => {
 
 .halo {
   paint-order: stroke fill;
-  -webkit-text-stroke: 5px white;
-  filter: drop-shadow(0 0 3px white);
+  -webkit-text-stroke: 6px white;
 }
 
 </style>
