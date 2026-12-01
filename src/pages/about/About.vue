@@ -46,7 +46,7 @@ const changerFollow = () => {
             playsinline
             class="fixed inset-0 w-full h-full object-cover blur-xs scale-105 z-0 pointer-events-none"
             >
-            <source src="/images/estrellas.mp4" />
+            <source src="/videos/estrellas.mp4" />
         </video>
 
         <div class="fixed top-5 left-5 z-60">

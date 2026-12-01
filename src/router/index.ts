@@ -5,11 +5,12 @@ import Home from "@/pages/home/Home.vue";
 import Warning from "@/pages/home/Warning.vue";
 import Play from "@/pages/play/Play.vue";
 import Select from "@/pages/play/select/Select.vue";
-
+import Lab from "@/pages/laboratory/Lab.vue";
+import Memes from "@/pages/filmoteca/memes/Memes.vue";
+import Pixel from "@/pages/filmoteca/pixel-art/Pixel.vue";
+import Videos from "@/pages/filmoteca/videos/Videos.vue";
 
 import { createRouter, createWebHashHistory } from "vue-router";
-import Lab from "@/pages/laboratory/Lab.vue";
-
 
 export const router = createRouter({
   history: createWebHashHistory(import.meta.env.BASE_URL),
@@ -26,9 +27,26 @@ export const router = createRouter({
       component: Home
     },
     {
-      path: '/video',
-      name: 'video',
-      component: Filmoteca
+      path: '/media',
+      name: 'media',
+      component: Filmoteca,
+      children: [
+        {
+          path: 'memes',
+          name: 'memes',
+          component: Memes,
+        },
+        {
+          path: 'pixel',
+          name: 'pixel-art',
+          component: Pixel
+        },
+        {
+          path: 'videos',
+          name: 'videos',
+          component: Videos
+        }
+      ]
     },
     {
       path: '/play',

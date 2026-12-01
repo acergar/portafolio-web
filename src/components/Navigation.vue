@@ -32,7 +32,7 @@ const emit = defineEmits<{
         
         <div class="absolute bottom-[300%] left-[72%] md:bottom-[350%] lg:bottom-[370%] lg:left-[74%] pointer-events-auto">
             <RetroButton 
-            to="/video"
+            to="/media"
             class="m-4 text-transparent text-base lg:text-xl handjet"
                     color="#FFF15C"
                     light="#FFF9B5"
@@ -60,7 +60,7 @@ const emit = defineEmits<{
             </RetroButton>
         </div>
      
-        <div class="absolute bottom-[30%] left-[47%] md:bottom-[800%] md:left-[11%] lg:bottom-[600%] lg:left-[67%] pointer-events-auto">
+        <div class="absolute bottom-[30%] left-[47%] md:bottom-[800%] md:left-[11%] lg:bottom-[600%] lg:left-[67%]  pointer-events-auto">
             <RetroButton 
             to="/lab"
             class="m-4 text-transparent text-base lg:text-xl handjet"
@@ -71,7 +71,7 @@ const emit = defineEmits<{
                 :light-opacity="0.3"
                 :dark-opacity="0.4"
             >
-            Care
+            Labo
             </RetroButton>
         </div>
        
