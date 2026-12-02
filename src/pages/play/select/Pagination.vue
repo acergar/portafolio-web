@@ -52,15 +52,16 @@ const acceptTama = () => {
 </script>
 
 <template>
-    <div class="flex items-center justify-center gap-2 mt-auto pb-14 lg:pb-12">
+    <div class="flex items-center justify-center gap-2 mt-auto pb-14 lg:pb-12 md:scale-110 lg:scale-120">
                 
             <Dialog>
             
-                <DialogTrigger as-child>
+               <DialogTrigger as-child>
                     <button
-                        class="mr-2 rounded-full border-2 border-gray-800 bg-gray-400 shadow-[1px_1px_0_black,-0px_-0px_0_white,inset_1px_1px_0_#e5e7eb,inset_-2px_-2px_0_#4b5563,0_4px_6px_0_black] max-w-none text-black p-1 hover:bg-gray-500 hover:text-gray-400  transition"
+                        class="info-button mr-2 relative rounded-full border-2 border-gray-800 bg-[#a8d8ff] shadow-[1px_1px_0_black,inset_1px_1px_0_#e5e7eb,inset_-1px_-2px_0_#4b5563,0_4px_6px_0_black] max-w-none text-black p-1 transition hover:bg-gray-500"
                     >
-                        <Info class="w-4 h-4" />
+                        <span class="info-border"></span>
+                        <Info class="w-4 h-4 relative z-10" />
                     </button>
                 </DialogTrigger>
 
@@ -133,7 +134,8 @@ const acceptTama = () => {
             
                 <DialogTrigger as-child>
                     <button
-                        class="ml-2 rounded-full border-2 border-gray-800 bg-gray-400 shadow-[1px_1px_0_black,-0px_-0px_0_white,inset_1px_1px_0_#e5e7eb,inset_-2px_-2px_0_#4b5563,0_4px_6px_0_black] max-w-none text-black p-1 hover:bg-gray-500 hover:text-gray-400  transition"
+                        :disabled="!infoTama"
+                        class="ml-2 rounded-full border-2 border-gray-800 bg-gray-400 shadow-[1px_1px_0_black,inset_1px_1px_0_#e5e7eb,inset_-2px_-2px_0_#4b5563,0_4px_6px_0_black] max-w-none text-black p-1 transition disabled:opacity-40 disabled:cursor-not-allowed hover:bg-gray-500"
                         aria-label="Confirmar personaje"
                     >
                         <Check class="w-4 h-4" />
@@ -161,10 +163,7 @@ const acceptTama = () => {
                             <button
                                 @click="acceptTama"
                                 :disabled="!infoTama"
-                                class="flex items-center gap-2 px-4 py-2 bg-green-300
-                                    text-black border-2 border-gray-800
-                                    shadow-[2px_2px_0_black]
-                                    hover:bg-green-400 disabled:opacity-40 handjet"
+                                class="flex items-center gap-2 px-4 py-2 bg-[#79C5FF] text-[#183B59] border-2 border-[#345D80] shadow-[2px_2px_0_#183B59] hover:bg-[#5AB5FF] handjet transition-colors"
                             >
                                 <Check class="w-4 h-4" />
                                 Aceptar
@@ -172,10 +171,7 @@ const acceptTama = () => {
 
                             <DialogClose as-child>
                                 <button
-                                class="flex items-center gap-2 px-4 py-2 bg-red-300
-                                        text-black border-2 border-gray-800
-                                        shadow-[2px_2px_0_black]
-                                        hover:bg-red-400 handjet"
+                                class="flex items-center gap-2 px-4 py-2 bg-[#FFE680] text-[#55451B] border-2 border-[#9B7B24] shadow-[2px_2px_0_#55451B] hover:bg-[#FFD84D] handjet transition-colors"
                                 >
                                 <X class="w-4 h-4" />
                                 Rechazar
@@ -191,5 +187,28 @@ const acceptTama = () => {
 </template>
 
 <style scoped>
+.info-button {
+    isolation: isolate;
+}
+
+.info-border {
+    position: absolute;
+    inset: -3px;
+    border: 2.5px solid #398FE5;
+    border-radius: 9999px;
+    pointer-events: none;
+    animation: info-border-pulse 4s ease-in-out infinite;
+}
+
+@keyframes info-border-pulse {
+    0%, 100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.16);
+        opacity: 1;
+    }
+}
 
 </style>

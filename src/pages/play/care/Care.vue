@@ -75,37 +75,49 @@ async function activarAnimacion(nombre: keyof typeof duraciones) {
     </div>
 
     <div
-      class="absolute bottom-[15%] left-1/2 -translate-x-1/2 flex items-center gap-4 z-30"
+      class="absolute bottom-[14%] lg:bottom-[12%] left-1/2 -translate-x-1/2 flex items-center gap-10 md:gap-25 lg:gap-40 z-30"
     >
       <button
         @click="activarAnimacion('jabon')"
-        class="w-16 h-16 p-2 border-2 border-black bg-yellow-100"
-      >
+        class="relative w-16 h-16 flex items-center justify-center bg-transparent border-0 active:scale-90 transition-transform duration-100"
+        >
+        <span 
+        class="absolute -inset-4 bg-[#a8d8ff] rotate-10 [clip-path:polygon(50%_0%,61%_25%,85%_15%,75%_39%,100%_50%,75%_61%,85%_85%,61%_75%,50%_100%,39%_75%,15%_85%,25%_61%,0%_50%,25%_39%,15%_15%,39%_25%)]"
+        >
+        </span>
         <img
           src="/images/icono1.png"
-          class="w-full h-full object-contain"
+          class="relative z-10 w-14 h-14 object-contain blur-[0.4px]"
           draggable="false"
         />
       </button>
 
       <button
         @click="activarAnimacion('comida')"
-        class="w-16 h-16 p-2 border-2 border-black bg-yellow-100"
+        class="relative w-16 h-16 flex items-center justify-center bg-transparent border-0 active:scale-90 transition-transform duration-100"      
       >
+        <span 
+        class="absolute -inset-4 bg-[#a8d8ff] rotate-10 [clip-path:polygon(50%_0%,61%_25%,85%_15%,75%_39%,100%_50%,75%_61%,85%_85%,61%_75%,50%_100%,39%_75%,15%_85%,25%_61%,0%_50%,25%_39%,15%_15%,39%_25%)]"
+        >
+        </span>
         <img
           src="/images/icono2.png"
-          class="w-full h-full object-contain"
+          class="relative z-10 w-14 h-14 object-contain blur-[0.5px]"
           draggable="false"
         />
       </button>
 
       <button
         @click="activarAnimacion('caricia')"
-        class="w-16 h-16 p-2 border-2 border-black bg-yellow-100"
+        class="relative w-16 h-16 flex items-center justify-center bg-transparent border-0 active:scale-90 transition-transform duration-100"      
       >
+        <span 
+        class="absolute -inset-4 bg-[#a8d8ff] rotate-10 [clip-path:polygon(50%_0%,61%_25%,85%_15%,75%_39%,100%_50%,75%_61%,85%_85%,61%_75%,50%_100%,39%_75%,15%_85%,25%_61%,0%_50%,25%_39%,15%_15%,39%_25%)]"
+        >
+        </span>
         <img
           src="/images/icono3.png"
-          class="w-full h-full object-contain"
+          class="relative z-10 w-14 h-14 object-contain blur-[0.6px]"
           draggable="false"
         />
       </button>
