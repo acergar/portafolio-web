@@ -20,7 +20,7 @@ const cambiarEstado = async () => {
     try {
       await video.value.play()
     } catch (error) {
-      console.error('No se pudo reproducir el vídeo:', error)
+      console.error('No se pudo reproducir el vídeo', error)
     }
   } else {
     video.value.pause()
@@ -82,7 +82,7 @@ const cambiarEstado = async () => {
 
         </div>
 
-        <div class="absolute left-[10%] top-[10.3%] w-[80%] h-[65.2%] overflow-hidden rounded-[8%] bg-black z-0">
+        <div class="absolute left-[9.3%] top-[10.3%] w-[82%] h-[65.2%] overflow-hidden rounded-[8%] bg-black z-0">
 
             <video
                 ref="video"
